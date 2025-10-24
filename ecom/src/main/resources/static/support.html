@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Support</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<header><div class="nav-left"><h2>Customer Service📞</h2></div><div class="nav-actions"><button onclick="location.href='index.html'">Home🏡</button></div></header>
+<div class="container">
+  <div class="center-card">
+    <h3>Are you facing any issues?</h3>
+    <form id="supportForm">
+      <label><input type="radio" name="issue" value="new"> I want help with new orders</label><br>
+      <label><input type="radio" name="issue" value="seller"> I want to contact the seller</label><br>
+      <label><input type="radio" name="issue" value="refund"> I want return & refund</label><br>
+      <textarea id="supportMsg" placeholder="More details (optional)" style="width:100%;height:80px;margin-top:10px;padding:8px"></textarea>
+      <div style="margin-top:12px"><button class="btn" type="button" id="submitSupport">Submit</button></div>
+    </form>
+    <div id="supportResult" style="margin-top:12px"></div>
+  </div>
+</div>
+<footer>© 2025 Underkart | Made with 💙</footer>
+<script>
+document.getElementById('submitSupport').addEventListener('click', ()=>{
+  const f = document.querySelector('input[name="issue"]:checked');
+  if (!f) { alert('Choose an option'); return; }
+  document.getElementById('supportResult').innerHTML = '<p>Our team will reach out to you soon. Thank you!</p>';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Cart</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<header>
+  <div class="nav-left"><h2>Underkart</h2></div>
+  <div class="search-bar"><input placeholder="Search..."/></div>
+  <div class="nav-actions"><button onclick="location.href='index.html'">Home</button></div>
+</header>
+
+<div class="container">
+  <div class="cart-container">
+    <h2>Your Cart</h2>
+    <div id="cartList"></div>
+    <div id="cartList"></div>
+
+<!-- TOTAL AMOUNT -->
+<div id="cartTotal" style="text-align:right; margin:12px 0; font-size:18px; font-weight:600;">
+  Total Amount: ₹0
+</div>
+
+
+    <h3>Delivery Address</h3>
+    <div class="address-form">
+      <input id="flat" placeholder="Flat / Apartment No" />
+      <input id="street" placeholder="Street & Area" />
+      <input id="city" placeholder="City" />
+      <input id="phone" placeholder="Phone Number" />
+      <textarea id="instructions" placeholder="Delivery instructions (optional)"></textarea>
+      <div style="display:flex;gap:10px;margin-top:12px">
+        <button class="btn" id="continueShopping">Continue Shopping</button>
+        <button class="btn" id="proceedPay">Proceed to Pay</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

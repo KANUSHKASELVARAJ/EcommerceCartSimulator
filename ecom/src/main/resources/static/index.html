@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Underkart - Home</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="nav-left">
+      <h2 style="margin:0">Underkart</h2>
+    </div>
+
+    <div class="search-bar">
+      <input id="searchBox" placeholder="Search for products..." />
+      <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <div class="nav-actions">
+      <button onclick="location.href='wishlist.html'">💝 Wishlist</button>
+      <button onclick="location.href='cart.html'">🛒 Cart</button>
+      <div style="display:flex;align-items:center;gap:8px">
+        <span id="navUser">Guest</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" style="width:36px;border-radius:50%"/>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="categories">
+      <button onclick="applyCategory('')">All</button>
+      <button onclick="applyCategory('Electronics')">Electronics</button>
+      <button onclick="applyCategory('Clothing')">Clothing</button>
+      <button onclick="applyCategory('Home')">Home</button>
+      <button onclick="applyCategory('Footwear')">Footwear</button>
+      <button onclick="applyCategory('Accessories')">Accessories</button>
+    </div>
+
+    <div class="budget-box">
+      <label>Your Budget (₹):</label>
+      <input id="budgetInput" type="number" placeholder="500" />
+      <button onclick="applyBudget()">Apply</button>
+    </div>
+
+    <div class="layout container">
+  <!-- left sidebar -->
+  <aside class="sidebar">
+    <h3>Dashboard</h3>
+    <button onclick="location.href='index.html'">🏠 Home</button>
+    <button onclick="location.href='cart.html'">🛒 Cart</button>
+    <button onclick="location.href='track.html'">📦 Your Orders</button>
+    <button onclick="location.href='wishlist.html'">💖 Wishlist</button>
+    <hr style="opacity:.2"/>
+    <h3>Support</h3>
+    <button onclick="location.href='support.html'">Are you facing any issues?</button>
+    <hr style="opacity:.2"/>
+    <button onclick="logout()">Log out</button>
+  </aside>
+
+  <!-- center products (full width beside sidebar) -->
+  <section id="productsCol">
+    <div id="productsGrid" class="products"></div>
+  </section>
+</div>
+
+  </div>
+
+  
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

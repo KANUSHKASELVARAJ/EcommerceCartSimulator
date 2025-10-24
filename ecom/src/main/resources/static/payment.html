@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Payment</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<header>
+  <div class="nav-left"><h2>Payment💳</h2></div>
+  <div class="nav-actions"><button onclick="location.href='cart.html'">Back</button></div>
+</header>
+
+<div class="container">
+  <div class="center-card">
+    <h3>Select Payment Method</h3>
+    <div style="display:flex;gap:12px;margin-top:12px;">
+      <button class="btn" id="payUPI">UPI - Google Pay / PhonePe / Paytm</button>
+      <button class="btn" id="payCard">Credit/Debit Card</button>
+      <button class="btn" id="payCOD">Cash on Delivery</button>
+    </div>
+    <div style="margin-top:18px">
+      <p id="payMessage"></p>
+      <div style="margin-top:12px">
+        <button class="btn" id="confirmBtn">Continue to Payment</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2025 Underkart | Made with 💙</footer>
+<script src="script.js"></script>
+<script src="payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Underkart - Login</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="login-box">
+    <h1>Welcome to Underkart🛒</h1>
+    <div class="tagline">Everything you love, under budget.</div>
+
+    <input id="loginUsername" placeholder="Username" />
+    <input id="loginPassword" type="password" placeholder="Password" />
+    <button class="btn" id="loginBtn">Login</button>
+
+    <p style="margin-top:12px">Don't have an account? <a class="link" href="#">Sign Up</a></p>
+  </div>
+
+  <footer>© 2025 Underkart | Made with 💙</footer>
+
+  <script>
+    // login logic: store { username } in localStorage
+    document.getElementById('loginBtn').addEventListener('click', () => {
+      const u = document.getElementById('loginUsername').value.trim();
+      const p = document.getElementById('loginPassword').value.trim();
+      if (!u || !p) { alert('Please fill out this field.'); return; }
+      localStorage.setItem('user', JSON.stringify({ username: u }));
+      // redirect to home
+      window.location.href = 'index.html';
+    });
+    // if already logged in, stay but allow manual login
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Track Order</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<header>
+  <div class="nav-left"><h2>Track Your Order🚛</h2></div>
+  <div class="nav-actions"><button onclick="location.href='index.html'">Home🏡</button></div>
+</header>
+
+<div class="container">
+  <div class="center-card">
+    <h3>Enter Tracking ID</h3>
+    <input id="trackingInput" placeholder="e.g. TRK12345 or TRK-ABCDEF1" style="padding:8px;width:60%"/>
+    <button class="btn" id="trackBtn">Track</button>
+
+    <div id="trackingResult" style="margin-top:18px"></div>
+  </div>
+</div>
+
+<footer>© 2025 Underkart | Made with 💙</footer>
+<script src="api.js"></script>
+<script src="track-local.js"></script>
+</body>
+</html>
