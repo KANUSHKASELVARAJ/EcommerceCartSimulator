@@ -19,7 +19,6 @@ public class Product {
 
     @Column(name = "image_url")
     private String imageUrl;
-
     private double price;
     private double mrp;
     private int stock;
